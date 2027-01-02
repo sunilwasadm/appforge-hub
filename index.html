@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>AppForge | Your Apps</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Arial, sans-serif;
+      background: #101827; color: #f8fafc;
+      min-height: 100vh; padding: 40px 20px;
+    }
+    main { max-width: 850px; margin: auto; }
+    header { margin: 30px 0 40px; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    header p { color: #aab6c8; }
+    .apps {
+      display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+      gap: 18px;
+    }
+    .app {
+      display: block; padding: 25px; border-radius: 18px;
+      background: #1d293b; color: white; text-decoration: none;
+      border: 1px solid #34445b; transition: .2s;
+    }
+    .app:hover { transform: translateY(-4px); border-color: #38d9a9; }
+    .icon { font-size: 32px; }
+    h2 { margin-bottom: 8px; }
+    .app p { color: #b5c0d0; line-height: 1.5; }
+    .soon { opacity: .65; cursor: default; }
+    footer { margin-top: 50px; color: #8190a5; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>⚡ AppForge</h1>
+      <p>One place for all your apps, tools and experiences.</p>
+    </header>
+
+    <section class="apps">
+      <a class="app" href="https://sunilwasadm.github.io/12-week-fitness-plan/">
+        <div class="icon">💪</div>
+        <h2>Fitness Plan</h2>
+        <p>Training schedules, workouts, nutrition and progress tracking.</p>
+        <strong>Open App →</strong>
+      </a>
+
+      <div class="app soon">
+        <div class="icon">📅</div>
+        <h2>Family Schedule</h2>
+        <p>Organize family activities, events and important dates.</p>
+        <strong>Coming Soon</strong>
+      </div>
+    </section>
+
+    <footer>AppForge · Your personal app hub</footer>
+  </main>
+</body>
+</html>
